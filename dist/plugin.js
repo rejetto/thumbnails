@@ -1,4 +1,4 @@
-exports.version = 5
+exports.version = 5.1
 exports.description = "Show thumbnails for images in place of icons. It uses EXIF if available."
 exports.apiRequired = 8.65 // ctx.state.fileSource
 exports.frontend_js = 'main.js'
@@ -58,6 +58,7 @@ exports.config = {
     },
 }
 exports.changelog = [
+    { "version": 5.1, "message": "Faster thumbnail generation when Sharp is unavailable" },
     { "version": 5, "message": "Added a configurable size limit for thumbnail generation" },
     { "version": 4.9, "message": "Work on platforms that are not supported by Sharp" },
     { "version": 4.84, "message": "Fixed cached JPEG type and embedded EXIF thumbnails" },

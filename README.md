@@ -14,7 +14,9 @@ In HFS Admin, open **Plugins → Get more**, search for **thumbnails** and insta
 
 ## Development
 
-Run `npm ci` and `npm run build` to rebuild `dist/jimp.min.js`, the standalone minified Jimp 1.6.1 bundle. Only image codecs and resizing are included; no runtime npm installation is needed. Run `npm test` for generation tests and an integration test using a real HFS build from `../hfs` (override its checkout path with `HFS_ROOT`).
+Use Node.js 22 or newer to run `npm ci` and `npm run build`. This rebuilds `dist/jimp.min.js`, the standalone Jimp 2.3.1 bundle with image codecs and resizing. HFS loads it without an npm installation.
+
+Run `npm test` for generation tests and an integration test using a real HFS build from `../hfs` (override its checkout path with `HFS_ROOT`). Jimp 2 officially requires Node.js 22 or newer, so after upgrading Jimp also test the bundle on Node.js 18 with a compatible HFS build.
 
 For local HFS development, link this repository's `dist` directory as `~/.hfs/plugins/thumbnails`.
 

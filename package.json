@@ -7,6 +7,6 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
-    "jimp": "1.6.1"
+    "jimp": "2.3.1"
   }
 }
